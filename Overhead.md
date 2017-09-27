@@ -55,7 +55,7 @@ We'll use the [lein-jmh][lein-jmh] plugin to run our benchmarks. Here is the `jm
 Now execute the following command:
 
 ```bash
-lein jmh '{:externs [demo.Native], :type :quick}'
+lein jmh '{:externs [demo.Native], :only [:fn :method :score], :type :quick}'
 # => ({:fn demo.core/add-boxed,      :score [1.76108890554332E8 "ops/s"]}
 #     {:fn demo.core/add-prim,       :score [3.96770743953259E8 "ops/s"]}
 #     {:method demo.Native/addBoxed, :score [1.83169450586705E8 "ops/s"]}
@@ -71,6 +71,6 @@ The complete code for this example can be found [here][gist].
 
 
 [gist]:       https://gist.github.com/jgpc42/dda3d793487e92ef462c5549d8510fb6
-[internals]:  https://github.com/jgpc42/insn/wiki/How-It-Works
+[internals]:  https://github.com/jgpc42/jmh-clojure/wiki/How-It-Works
 [lein-jmh]:   https://github.com/jgpc42/lein-jmh
 [results]:    https://gist.github.com/jgpc42/dda3d793487e92ef462c5549d8510fb6#file-results-edn

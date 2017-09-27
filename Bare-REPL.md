@@ -1,4 +1,4 @@
-When using this library without a tool such as Leiningen that manages your classpath and Clojure's `*compile-path*`, you will need to make sure that the `*compile-path*` exists and is on the classpath.
+When using this library without a tool such as Leiningen that manages Clojure's `*compile-path*`, you will need to manually make sure that it exists and is on the classpath.
 
 For example, we'll run benchmarks in a bare REPL started via `clojure.jar`:
 
@@ -19,7 +19,7 @@ Now in your REPL, you can run jmh-clojure like normal:
 # => {:score [9.936689 "ops/s"], #_...}
 ```
 
-When you're done, you will likely want to remove the generated class and resource files required by JMH.
+When you're done, you will likely want to remove the generated class and resource files.
 
 ```bash
 rm -rf classes/jmh* classes/META-INF/{BenchmarkList,CompilerHints}

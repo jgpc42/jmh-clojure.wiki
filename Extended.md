@@ -34,13 +34,14 @@ Notice how the `:str` results remain consistent with the previous results, but t
 ;;     {:tag [:vec 100000], :score [6.1636447829743E7 "ops/s"]})
 ```
 
-Now the second `:str` result is slower than the first. Actually, both of the above results are misleading. Over ten [runs][results], the manual results are more varied (the criterium [results][criterium] show a similar trend), while the forked results remain mostly consistent, with only one or two outliers. A likely explanation is found in the javadoc [here][forking].
+Now the second `:str` result is slower than the first. Actually, both of the above results are misleading. Over ten [runs][results], the manual results are more varied (the criterium [results][criterium] show a similar trend), while the [forked][forked] results remain mostly consistent, with only one or two outliers. A likely explanation is found in the javadoc [here][forking].
 
 Sometimes however, benchmarking within the same JVM process is what you want. But we don't have to resort to benchmarking manually like above. Simply specifying `:fork 0` in the `bench-opts` above accomplishes the same thing.
 
 
 
 [criterium]:  https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L157
+[forked]:     https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L1
 [forking]:    http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_12_Forking.java
 [readme]:     https://github.com/jgpc42/jmh-clojure#quick-start
 [results]:    https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L53
