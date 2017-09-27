@@ -1,0 +1,56 @@
+It is recommended that you first understand how JMH works when used from Java, and have read the examples in the [sample file][sample] before reading this. Also note that understanding the internals is not important for general usage.
+
+For every `:fn` in your `:benchmarks` and `:states`, a separate class file is generated. Benchmark `:options` translate to JMH benchmark annotations, and `:params` are compiled as state class instance fields.
+
+For example, the following data:
+
+```clojure
+{:benchmarks [{:fn some.ns/foo, :args [:state/bar]}]
+ :states {:bar {:fn some.ns/bar, :args [:param/quux]}}
+ :params {:quux "{:data 42}"}}
+```
+
+is compiled into the following two classes, which we'll represent with some Java code:
+
+```java
+package $generated_package_name;
+import clojure.lang.IFn;
+
+public class $generated_class_name {
+    private static final IFn _fn = require_and_resolve("some.ns/foo");
+
+    /* benchmark_annotations */
+    public final Object run ($generated_state_name state) {
+        return _fn.invoke(state._value);
+    }
+}
+```
+
+```java
+package $generated_package_name;
+import clojure.lang.IFn;
+
+/* state_annotation */
+public class $generated_state_name {
+    private static final IFn _trial_setup_fn = require_and_resolve("some.ns/bar");
+
+    /* parameter_annotation */
+    private String _param_quux = "{:data 42}";
+
+    public Object _value;
+
+    /* fixture_annotation */
+    public final void trial_setup () {
+        Object arg = read_and_evaluate(_param_quux);
+        _value = _trial_setup_fn.invoke(arg);
+    }
+}
+```
+
+Note that JMH expects state value and parameter fields to be non-`final`, and is responsible for maintaining thread-safe access. Also, the `public` state value fields are only ever accessed from benchmark and state fixture methods in the generated code.
+
+The above is a somewhat simplified view, but is conceptually accurate. Other considerations include whether `some.ns/foo` takes or returns primitive values, uses parameters or JMH infrastructure arguments, is to be `apply`-ed, etc.
+
+
+
+[sample]:  https://github.com/jgpc42/jmh-clojure/blob/master/resources/sample.jmh.edn

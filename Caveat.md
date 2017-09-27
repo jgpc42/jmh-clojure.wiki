@@ -1,0 +1,1 @@
+As is always the case with benchmarking, results can vary based on hardware, operating system, JVM vendor/version/options, and many other factors. JMH tries its best to minimize or eliminate as many of them as possible, but there will always be an additional element of randomness due to the inherent non-determinism of the JVM.
