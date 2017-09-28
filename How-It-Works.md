@@ -10,38 +10,42 @@ For example, the following data:
  :params {:quux "{:data 42}"}}
 ```
 
-is compiled into the following two classes, which we'll represent with some Java code:
+is compiled into the following two classes, which we'll represent with some Java code. The identifiers prefixed with `$` represent unique generated names:
 
 ```java
-package $generated_package_name;
-import clojure.lang.IFn;
+package $jmh;
 
-public class $generated_class_name {
+import clojure.lang.IFn;
+import org.openjdk.jmh.annotations.*;
+
+public class $Foo {
     private static final IFn _fn = require_and_resolve("some.ns/foo");
 
-    /* benchmark_annotations */
-    public final Object run ($generated_state_name state) {
+    @Benchmark
+    public final Object run ($Bar state) {
         return _fn.invoke(state._value);
     }
 }
 ```
 
 ```java
-package $generated_package_name;
-import clojure.lang.IFn;
+package $jmh;
 
-/* state_annotation */
-public class $generated_state_name {
+import clojure.lang.IFn;
+import org.openjdk.jmh.annotations.*;
+
+@State(Scope.Benchmark)
+public class $Bar {
     private static final IFn _trial_setup_fn = require_and_resolve("some.ns/bar");
 
-    /* parameter_annotation */
-    private String _param_quux = "{:data 42}";
+    @Param({"{:data 42}"})
+    private String _param_$quux;
 
     public Object _value;
 
-    /* fixture_annotation */
+    @Setup(Level.Trial)
     public final void trial_setup () {
-        Object arg = read_and_evaluate(_param_quux);
+        Object arg = read_and_evaluate(_param_$quux);
         _value = _trial_setup_fn.invoke(arg);
     }
 }
