@@ -3,7 +3,6 @@ Since jmh-clojure can also run externally defined (normally in Java) benchmarks,
 ```java
 package demo;
 
-import java.util.Arrays;
 import java.util.concurrent.ThreadLocalRandom;
 import org.openjdk.jmh.annotations.*;
 
