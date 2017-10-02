@@ -16,7 +16,7 @@ Now in your REPL, you can run jmh-clojure like normal:
 (require '[jmh.core :as jmh])
 
 (jmh/run-fn #(Thread/sleep 100))
-# => {:score [9.936689 "ops/s"], #_...}
+;; => {:score [9.936689 "ops/s"], #_...}
 ```
 
 When you're done, you will likely want to remove the generated class and resource files.
