@@ -7,7 +7,7 @@ For example, the following data:
 ```clojure
 {:benchmarks [{:fn some.ns/foo, :args [:state/bar]}]
  :states {:bar {:fn some.ns/bar, :args [:param/quux]}}
- :params {:quux "{:data 42}"}}
+ :params {:quux {:data 42}}}
 ```
 
 is compiled into the following two classes, which we'll represent with some Java code. The identifiers prefixed with `$` represent unique generated names:
@@ -19,7 +19,7 @@ import clojure.lang.IFn;
 import org.openjdk.jmh.annotations.*;
 
 public class $Foo {
-    private static final IFn _fn = require_and_resolve("some.ns/foo");
+    private static final IFn _fn = ... /* require and resolve `some.ns/foo` */ ;
 
     @Benchmark
     public final Object run ($Bar state) {
@@ -36,7 +36,7 @@ import org.openjdk.jmh.annotations.*;
 
 @State(Scope.Benchmark)
 public class $Bar {
-    private static final IFn _trial_setup_fn = require_and_resolve("some.ns/bar");
+    private static final IFn _trial_setup_fn = ... /* require and resolve `some.ns/bar` */ ;
 
     @Param({"{:data 42}"})
     private String _param_$quux;
@@ -45,7 +45,7 @@ public class $Bar {
 
     @Setup(Level.Trial)
     public final void trial_setup () {
-        Object arg = read_and_evaluate(_param_$quux);
+        Object arg = ... /* read as data _param_$quux */ ;
         _value = _trial_setup_fn.invoke(arg);
     }
 }
