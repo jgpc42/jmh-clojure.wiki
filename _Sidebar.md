@@ -5,6 +5,7 @@
 * [[Bare REPL]]
 
 ## Topics
+* [[Fn Expressions]]
 * [[How It Works]]
 * [[Overhead]]
 
