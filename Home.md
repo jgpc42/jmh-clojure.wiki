@@ -2,15 +2,15 @@
 * [[Extended]]
   - Continuation of the [quick start][readme] example from the README.
 * [[Bare REPL]]
-  - Instructions on how to run in a unmanaged environment.
+  - Instructions on how to run in an unmanaged environment.
 
 ## Topics
 * [[Fn Expressions]]
-  - Best-practices concerning the use function expressions.
+  - Best-practices concerning the use of function expressions.
 * [[How It Works]]
   - Low-level details on how benchmarks are compiled for use with JMH.
 * [[Overhead]]
-  - Comparison between a benchmark written in Java and an equivalent one in Clojure.
+  - Comparison between a benchmark written in Java and an equivalent in Clojure.
 
 ## Other
 * [[Caveat]]
