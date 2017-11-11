@@ -19,7 +19,7 @@ import clojure.lang.IFn;
 import org.openjdk.jmh.annotations.*;
 
 public class $Foo {
-    private static final IFn _fn = ... /* require and resolve `some.ns/foo` */ ;
+    private static final IFn _fn = /* (deref (ns-resolve 'some.ns 'foo)) */ ;
 
     @Benchmark
     public final Object run ($Bar state) {
@@ -36,7 +36,7 @@ import org.openjdk.jmh.annotations.*;
 
 @State(Scope.Benchmark)
 public class $Bar {
-    private static final IFn _trial_setup_fn = ... /* require and resolve `some.ns/bar` */ ;
+    private static final IFn _trial_setup_fn = /* (deref (ns-resolve 'some.ns 'bar)) */ ;
 
     @Param({"{:data 42}"})
     private String _param_$quux;
@@ -45,7 +45,7 @@ public class $Bar {
 
     @Setup(Level.Trial)
     public final void trial_setup () {
-        Object arg = ... /* read as data _param_$quux */ ;
+        Object arg = /* (clojure.edn/read-string "value of _param_$quux") */ ;
         _value = _trial_setup_fn.invoke(arg);
     }
 }
