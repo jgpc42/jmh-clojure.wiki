@@ -3,11 +3,11 @@ When using this library without a tool such as Leiningen that manages Clojure's 
 For example, we'll run benchmarks in a bare REPL started via `clojure.jar`:
 
 ```bash
-CLASSPATH=...  # clojure.jar, jmh-clojure and dependencies
+$ CLASSPATH=...  # clojure.jar, jmh-clojure and dependencies
 
-mkdir -p classes  # Clojure's default for *compile-path*
+$ mkdir -p classes  # Clojure's default for *compile-path*
 
-java -cp "$CLASSPATH":classes clojure.main -r
+$ java -cp "$CLASSPATH":classes clojure.main -r
 ```
 
 Now in your REPL, you can run jmh-clojure like normal:
@@ -22,5 +22,5 @@ Now in your REPL, you can run jmh-clojure like normal:
 When you're done, you will likely want to remove the generated class and resource files.
 
 ```bash
-rm -rf classes/jmh* classes/META-INF/{BenchmarkList,CompilerHints}
+$ rm -rf classes/jmh* classes/META-INF/{BenchmarkList,CompilerHints}
 ```
