@@ -3,6 +3,7 @@
 ## Examples
 * [[Extended]]
 * [[Bare REPL]]
+* [[Clojure 1.9 CLI]]
 
 ## Topics
 * [[Fn Expressions]]

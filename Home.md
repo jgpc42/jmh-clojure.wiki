@@ -3,6 +3,8 @@
   - Continuation of the [quick start][readme] example from the README.
 * [[Bare REPL]]
   - Instructions on how to run in an unmanaged environment.
+* [[Clojure 1.9 CLI]]
+  - Running using [`tools.deps.alpha`][deps] and the new Clojure 1.9 command-line [tools][tools].
 
 ## Topics
 * [[Fn Expressions]]
@@ -22,6 +24,8 @@
 
 
 
+[deps]:    https://github.com/clojure/tools.deps.alpha
 [doc]:     https://jgpc42.github.io/jmh-clojure/doc
 [readme]:  https://github.com/jgpc42/jmh-clojure#quick-start
 [sample]:  https://github.com/jgpc42/jmh-clojure/blob/master/resources/sample.jmh.edn
+[tools]:   https://clojure.org/guides/deps_and_cli
