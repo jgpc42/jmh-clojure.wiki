@@ -1,6 +1,6 @@
 It is recommended that you first understand how JMH works when used from Java, and have read the examples in the [sample file][sample] before reading this. Also note that understanding the internals is not important for general usage.
 
-For every `:fn` in your `:benchmarks` and `:states`, a separate class file is generated. Benchmark `:options` translate to JMH benchmark annotations, and `:params` are compiled as state class instance fields.
+For each benchmark and state, a separate class file is generated. Benchmark `:options` translate to JMH benchmark annotations, and `:params` are compiled as state class instance fields.
 
 For example, the following data:
 
