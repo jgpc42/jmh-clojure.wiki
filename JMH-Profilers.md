@@ -55,7 +55,7 @@ Which yields:
 
 What's going on here? It turns out that, currently, this profiler only reports its [findings][stack] via the JMH raw-text runner [format][text]. For profilers like this, we can only see their results by enabling the JMH `:status` log during our run:
 
-```clojure
+```bash
 $ lein jmh '{:profilers "stack", :status true}'
 ```
 
