@@ -8,6 +8,7 @@
 ## Topics
 * [[Fn Expressions]]
 * [[How It Works]]
+* [[JMH Profilers]]
 * [[Overhead]]
 
 ## Other

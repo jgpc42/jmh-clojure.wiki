@@ -11,6 +11,8 @@
   - Best-practices concerning the use of function expressions.
 * [[How It Works]]
   - Low-level details on how benchmarks are compiled for use with JMH.
+* [[JMH Profilers]]
+  - Instructions how to use JMH's built-in profiling support.
 * [[Overhead]]
   - Comparison between a benchmark written in Java and an equivalent in Clojure.
 
