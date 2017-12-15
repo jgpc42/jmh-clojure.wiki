@@ -41,7 +41,7 @@ Which eventually will emit something like this:
 
 Unfortunately, some profilers don't provide all (or any) of their data in an easily-accessible way. Let's try the `"stack"` profiler:
 
-```clojure
+```bash
 $ lein jmh '{:profilers "stack"}'
 ```
 
