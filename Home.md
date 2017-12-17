@@ -13,7 +13,7 @@
   - Low-level details on how benchmarks are compiled for use with JMH.
 * [[JMH Profilers]]
   - Utilize JMH's built-in profiler support.
-    - Also provides an [[example|JMH Profilers]](#External-profilers) of configuring an external [JFR][jfr] profiler.
+    - Also provides an [example](../JMH-Profilers#external-profilers) of configuring an external [JFR][jfr] profiler.
 * [[Overhead]]
   - Comparison between a benchmark written in Java and an equivalent in Clojure.
 
