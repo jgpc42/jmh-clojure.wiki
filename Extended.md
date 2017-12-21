@@ -38,6 +38,8 @@ Now the second `:str` result is slower than the first. Actually, both of the abo
 
 Sometimes however, benchmarking within the same JVM process is what you want. But we don't have to resort to benchmarking manually like above. Simply specifying `:fork 0` in the `bench-opts` above accomplishes the same thing.
 
+Finally, I should mention that we could probably achieve even more consistency with the initial forked runs by omitting the `:quick` option type. 
+
 
 
 [criterium]:  https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L157
