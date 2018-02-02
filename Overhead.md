@@ -23,7 +23,7 @@ public class Native {
         public final long primValue;
 
         public LongState () {
-            boxedValue = primValue = ThreadLocalRandom.current().nextLong(Long.MAX_VALUE);
+            boxedValue = primValue = ThreadLocalRandom.current().nextLong(Integer.MAX_VALUE);
         }
     }
 }
@@ -39,7 +39,7 @@ public class Native {
   (unchecked-add a b))
 
 (defn random-long []
-  (rand Long/MAX_VALUE))
+  (rand Integer/MAX_VALUE))
 ```
 
 We'll use the [lein-jmh][lein-jmh] plugin to run our benchmarks. Here is the `jmh.edn` file:
