@@ -63,7 +63,7 @@ lein jmh '{:externs [demo.Native], :only [:fn :method :score], :type :quick}'
 
 We can see that the overhead introduced by this library is virtually non-existant. The boxed versions are there just to prove that Hotspot is not doing some clever optimization tricks to our code that would influence [results][results].
 
-Note that the Java state fields are non-final. For more on why this is, see [here][final];
+Note that the Java state fields are non-final. For more on why this is, see [here][final].
 
 For more, please see "[How It Works][internals]".
 
