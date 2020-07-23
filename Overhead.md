@@ -19,8 +19,8 @@ public class Native {
 
     @State(Scope.Thread)
     public static class LongState {
-        public final Long boxedValue;
-        public final long primValue;
+        public Long boxedValue; // non-final on purpose
+        public long primValue;
 
         public LongState () {
             boxedValue = primValue = ThreadLocalRandom.current().nextLong(Integer.MAX_VALUE);
@@ -63,12 +63,15 @@ lein jmh '{:externs [demo.Native], :only [:fn :method :score], :type :quick}'
 
 We can see that the overhead introduced by this library is virtually non-existant. The boxed versions are there just to prove that Hotspot is not doing some clever optimization tricks to our code that would influence [results][results].
 
+Note that the Java state fields are non-final. For more on why this is, see [here][final];
+
 For more, please see "[How It Works][internals]".
 
 The complete code for this example can be found [here][gist].
 
 
 
+[final]:      http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_10_ConstantFold.java
 [gist]:       https://gist.github.com/jgpc42/dda3d793487e92ef462c5549d8510fb6
 [internals]:  https://github.com/jgpc42/jmh-clojure/wiki/How-It-Works
 [lein-jmh]:   https://github.com/jgpc42/lein-jmh
