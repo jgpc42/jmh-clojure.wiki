@@ -1,3 +1,5 @@
+**Note:** there is an updated version of this example [here][talk].
+
 Continuing our example from the [README][readme], we'll now show how running benchmarks in the same process can sometimes influence results. Below, we use the `run-expr` macro and the `bench-opts` from before to manually run our benchmarks.
 
 ```clojure
@@ -38,7 +40,7 @@ Now the second `:str` result is slower than the first. Actually, both of the abo
 
 Sometimes however, benchmarking within the same JVM process is what you want. But we don't have to resort to benchmarking manually like above. Simply specifying `:fork 0` in the `bench-opts` above accomplishes the same thing.
 
-Finally, I should mention that we could probably achieve even more consistency with the initial forked runs by omitting the `:quick` option type. 
+Finally, I should mention that we could probably achieve even more consistency with the initial forked runs by omitting the `:quick` option type.
 
 
 
@@ -47,3 +49,4 @@ Finally, I should mention that we could probably achieve even more consistency w
 [forking]:    http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_12_Forking.java
 [readme]:     https://github.com/jgpc42/jmh-clojure#quick-start
 [results]:    https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L53
+[talk]:       https://github.com/jgpc42/london-clojurians-jmh-talk-2020
