@@ -50,9 +50,7 @@ lein jmh '{:only [:fn :score], :format :table, :type :dlink}'
 
 We see the difference when the var overhead is taken out of the picture: both are virtually identical. Just to reiterate, neither of our functions here have been AOT-compiled.
 
-Also note, `jmh-clojure` [explicitly dereferences][ohead] benchmark `Var`s when they are [required][reqd] in a JMH subprocess, so there is no var-indirection overhead there either.
-
-For more, please see "[How It Works][hitw]".
+Also note, `jmh-clojure` [explicitly dereferences][hitw] benchmark `Var`s when they are [required][reqd] in a JMH subprocess, so there is no var-indirection [overhead][ohead] there either.
 
 
 
