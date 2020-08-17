@@ -7,6 +7,8 @@
   - Running using [`tools.deps.alpha`][deps] and the new Clojure 1.9 command-line [tools][tools].
 
 ## Topics
+* [[Direct Linking]]
+  - How to easily use this feature with JMH forks.
 * [[Fn Expressions]]
   - Best-practices concerning the use of function expressions.
 * [[How It Works]]

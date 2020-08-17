@@ -1,3 +1,5 @@
+**Note:** this is still mostly correct, but as of version `0.4.0`, all benchmarks are compiled into a single class.
+
 It is recommended that you first understand how JMH works when used from Java, and have read the examples in the [sample file][sample] before reading this. Also note that understanding the internals is not important for general usage.
 
 For each `:benchmarks` element and `:states` key, a separate class file is generated. Benchmark `:options` translate to JMH benchmark annotations, and `:params` are compiled as state class instance fields.

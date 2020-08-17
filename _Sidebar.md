@@ -6,6 +6,7 @@
 * [[Clojure 1.9 CLI]]
 
 ## Topics
+* [[Direct Linking]]
 * [[Fn Expressions]]
 * [[How It Works]]
 * [[JMH Profilers]]
