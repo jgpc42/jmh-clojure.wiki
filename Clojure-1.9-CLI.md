@@ -59,11 +59,11 @@ $ clj -m demo.run '{:type :test}'
 
 That should be a sufficient start to branch out from. Please see the *Deps and CLI* [docs][docs] for more information.
 
-Lastly, it should be mentioned that if using Leiningen, the [`lein-jmh`][lein-jmh] plugin automates the entire process outlined above. It also provides some additional convenience features like sorting, table output, and more that would need to be implemented manually in our runner namespace above.
+Also, see the companion [`task`][task] library which can be used with `tools.deps` to provides some additional convenience features like sorting, table output, and more.
 
 
 
-[alias]:     https://clojure.org/guides/deps_and_cli#extra_paths
-[bare]:      https://github.com/jgpc42/jmh-clojure/wiki/Bare-REPL
-[docs]:      https://clojure.org/reference/deps_and_cli
-[lein-jmh]:  https://github.com/jgpc42/lein-jmh
+[alias]:  https://clojure.org/guides/deps_and_cli#extra_paths
+[bare]:   https://github.com/jgpc42/jmh-clojure/wiki/Bare-REPL
+[docs]:   https://clojure.org/reference/deps_and_cli
+[task]:   https://github.com/jgpc42/lein-jmh/tree/master/task
