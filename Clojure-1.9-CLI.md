@@ -66,4 +66,4 @@ Also, see the companion [`task`][task] library which can be used with `tools.dep
 [alias]:  https://clojure.org/guides/deps_and_cli#extra_paths
 [bare]:   https://github.com/jgpc42/jmh-clojure/wiki/Bare-REPL
 [docs]:   https://clojure.org/reference/deps_and_cli
-[task]:   https://github.com/jgpc42/lein-jmh/tree/master/task
+[task]:   https://github.com/jgpc42/lein-jmh/tree/master/task#what-is-it
