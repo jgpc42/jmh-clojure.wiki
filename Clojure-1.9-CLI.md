@@ -54,7 +54,7 @@ Finally, to run our benchmarks.
 
 ```bash
 $ clj -M -m demo.run '{:type :quick}'
-# => ({:mode :single-shot, :score [0.10025 "s/op"], :fn demo.core/spin #_...})
+# => ({:fn demo.core/spin #_...})
 ```
 
 That should be a sufficient start to branch out from. Please see the *Deps and CLI* [docs][docs] for more information.
