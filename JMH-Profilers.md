@@ -70,6 +70,8 @@ For more on profiling, I'd recommend [this][blog] overview blog post.
 
 JMH also supports externally defined profiler classes. For example, the [spf4j][spf4j] framework provides one that enables [Java Flight Recorder][jfr] for forked JVM processes. To use it, we'll declare a dependency in our `project.clj`:
 
+**Note:** as of version `1.25`, JMH ships with a built-in JFR profiler.
+
 ```clojure
 (defproject our-project "0.1.0-SNAPSHOT"
   #_...
@@ -96,10 +98,10 @@ Finally, it should be stated that I don't necessarily endorse the above profiler
 
 [blog]:      http://java-performance.info/introduction-jmh-profilers/
 [jfr]:       https://docs.oracle.com/javacomponents/index.html
-[jmh]:       http://hg.openjdk.java.net/code-tools/jmh
+[jmh]:       https://github.com/openjdk/jmh
 [lein-jmh]:  https://github.com/jgpc42/lein-jmh
-[profs]:     http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_35_Profilers.java#l56
+[profs]:     https://github.com/openjdk/jmh/blob/09f4ecf/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_35_Profilers.java#L56
 [source]:    https://github.com/zolyfarkas/spf4j/blob/5a94125/spf4j-jmh/src/main/java/org/spf4j/stackmonitor/JmhFlightRecorderProfiler.java
 [spf4j]:     https://github.com/zolyfarkas/spf4j
-[stack]:     http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-core/src/main/java/org/openjdk/jmh/profile/StackProfiler.java#l276
-[text]:      http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-core/src/main/java/org/openjdk/jmh/runner/format/TextReportFormat.java#l203
+[stack]:     https://github.com/openjdk/jmh/blob/7406af9/jmh-core/src/main/java/org/openjdk/jmh/profile/StackProfiler.java#L276
+[text]:      https://github.com/openjdk/jmh/blob/b63de39/jmh-core/src/main/java/org/openjdk/jmh/runner/format/TextReportFormat.java#L203

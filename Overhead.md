@@ -71,7 +71,7 @@ The complete code for this example can be found [here][gist].
 
 
 
-[final]:      http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_10_ConstantFold.java
+[final]:      https://github.com/openjdk/jmh/blob/4d10825/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_10_ConstantFold.java
 [gist]:       https://gist.github.com/jgpc42/dda3d793487e92ef462c5549d8510fb6
 [internals]:  https://github.com/jgpc42/jmh-clojure/wiki/How-It-Works
 [lein-jmh]:   https://github.com/jgpc42/lein-jmh

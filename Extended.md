@@ -46,7 +46,7 @@ Finally, I should mention that we could probably achieve even more consistency w
 
 [criterium]:  https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L157
 [forked]:     https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L1
-[forking]:    http://hg.openjdk.java.net/code-tools/jmh/file/1ddf31f810a3/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_12_Forking.java
+[forking]:    https://github.com/openjdk/jmh/blob/4d10825/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_12_Forking.java
 [readme]:     https://github.com/jgpc42/jmh-clojure#quick-start
 [results]:    https://gist.github.com/jgpc42/4d8a828f8d0739748afa71035f2b2c9c#file-results-edn-L53
 [talk]:       https://github.com/jgpc42/london-clojurians-jmh-talk-2020
