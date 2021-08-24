@@ -11,7 +11,7 @@ And our `deps.edn` file in the root `demo-project` directory:
 
 ```clojure
 {:paths ["src" "classes"]
- :deps {jmh-clojure {:mvn/version "0.1.7"}}}
+ :deps {jmh-clojure {:mvn/version "0.4.1"}}}
 ```
 
 The `classes` directory is added to the class path via the `:paths` section. Alternatively, you could use an [alias][alias] and `:extra-paths`. We keep it simple here.
@@ -53,7 +53,7 @@ The above file reads our benchmarks from the arbitrarily chosen `benchmarks.edn`
 Finally, to run our benchmarks.
 
 ```bash
-$ clj -m demo.run '{:type :test}'
+$ clj -M -m demo.run '{:type :quick}'
 # => ({:mode :single-shot, :score [0.10025 "s/op"], :fn demo.core/spin #_...})
 ```
 
@@ -66,4 +66,4 @@ Also, see the companion [`task`][task] library which can be used with `tools.dep
 [alias]:  https://clojure.org/guides/deps_and_cli#extra_paths
 [bare]:   https://github.com/jgpc42/jmh-clojure/wiki/Bare-REPL
 [docs]:   https://clojure.org/reference/deps_and_cli
-[task]:   https://github.com/jgpc42/lein-jmh/tree/master/task#what-is-it
+[task]:   https://github.com/jgpc42/jmh-clojure-task#what-is-it
